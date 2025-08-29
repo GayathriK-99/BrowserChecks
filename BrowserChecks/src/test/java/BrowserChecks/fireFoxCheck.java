@@ -1,0 +1,25 @@
+package BrowserChecks;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class fireFoxCheck {
+
+	public static void main(String[] args) throws InterruptedException {
+	
+		WebDriver driver = new FirefoxDriver();
+		driver.manage().window().maximize();
+		driver.get("http://google.com");
+		driver.navigate().refresh();
+		System.out.println("page refreshed");
+		System.out.println(driver.getCurrentUrl());
+		System.out.println(driver.getTitle());
+		Thread.sleep(5000);
+		driver.close();
+		
+		
+
+	}
+
+}
